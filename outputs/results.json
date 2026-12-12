@@ -1,0 +1,1469 @@
+{
+  "kpis": {
+    "transactions": 9993,
+    "orders": 5009,
+    "customers": 793,
+    "revenue": 2296919.49,
+    "profit": 286409.08,
+    "margin": 0.1247,
+    "date_from": "2015-01-03",
+    "date_to": "2018-12-30",
+    "snapshot_date": "2018-12-31",
+    "high_value_customers": 267,
+    "high_value_customer_share": 0.3367,
+    "high_value_revenue_share": 0.651,
+    "churn_risk_customers": 40,
+    "churn_risk_revenue": 257592.49,
+    "furniture_revenue_share": 0.3229,
+    "furniture_margin": 0.0249,
+    "median_order_gap_days": 128.0,
+    "kmeans_k": 4
+  },
+  "config": {
+    "high_value_revenue_share": 0.65,
+    "churn_recency_days": 180
+  },
+  "kmeans_diagnostics": [
+    {
+      "k": 2,
+      "inertia": 1481.98,
+      "silhouette": 0.3497
+    },
+    {
+      "k": 3,
+      "inertia": 1183.33,
+      "silhouette": 0.2542
+    },
+    {
+      "k": 4,
+      "inertia": 987.1,
+      "silhouette": 0.2555
+    },
+    {
+      "k": 5,
+      "inertia": 853.61,
+      "silhouette": 0.2506
+    },
+    {
+      "k": 6,
+      "inertia": 773.54,
+      "silhouette": 0.2457
+    },
+    {
+      "k": 7,
+      "inertia": 703.72,
+      "silhouette": 0.2334
+    },
+    {
+      "k": 8,
+      "inertia": 637.59,
+      "silhouette": 0.2401
+    }
+  ],
+  "segments": [
+    {
+      "kmeans_segment": "Champions",
+      "customers": 246,
+      "revenue": 1190196.7358,
+      "profit": 159201.776,
+      "avg_recency": 98.4472,
+      "avg_frequency": 8.6911,
+      "avg_monetary": 4838.1981,
+      "high_value_customers": 164,
+      "customer_share": 0.3102,
+      "revenue_share": 0.5182
+    },
+    {
+      "kmeans_segment": "Recent / Promising",
+      "customers": 199,
+      "revenue": 539303.9537,
+      "profit": 71737.6731,
+      "avg_recency": 19.7337,
+      "avg_frequency": 6.7889,
+      "avg_monetary": 2710.0701,
+      "high_value_customers": 66,
+      "customer_share": 0.2509,
+      "revenue_share": 0.2348
+    },
+    {
+      "kmeans_segment": "At Risk",
+      "customers": 264,
+      "revenue": 530751.556,
+      "profit": 53603.2856,
+      "avg_recency": 234.3902,
+      "avg_frequency": 4.9356,
+      "avg_monetary": 2010.4226,
+      "high_value_customers": 37,
+      "customer_share": 0.3329,
+      "revenue_share": 0.2311
+    },
+    {
+      "kmeans_segment": "Hibernating",
+      "customers": 84,
+      "revenue": 36667.2428,
+      "profit": 1866.3458,
+      "avg_recency": 323.3333,
+      "avg_frequency": 2.5833,
+      "avg_monetary": 436.5148,
+      "high_value_customers": 0,
+      "customer_share": 0.1059,
+      "revenue_share": 0.016
+    }
+  ],
+  "pareto": [
+    {
+      "customer_pct": 0.0,
+      "revenue_pct": 0.0
+    },
+    {
+      "customer_pct": 0.0013,
+      "revenue_pct": 0.0109
+    },
+    {
+      "customer_pct": 0.0214,
+      "revenue_pct": 0.1017
+    },
+    {
+      "customer_pct": 0.0416,
+      "revenue_pct": 0.1656
+    },
+    {
+      "customer_pct": 0.0618,
+      "revenue_pct": 0.2202
+    },
+    {
+      "customer_pct": 0.082,
+      "revenue_pct": 0.2681
+    },
+    {
+      "customer_pct": 0.1021,
+      "revenue_pct": 0.3114
+    },
+    {
+      "customer_pct": 0.1223,
+      "revenue_pct": 0.3511
+    },
+    {
+      "customer_pct": 0.1438,
+      "revenue_pct": 0.3904
+    },
+    {
+      "customer_pct": 0.1639,
+      "revenue_pct": 0.4245
+    },
+    {
+      "customer_pct": 0.1841,
+      "revenue_pct": 0.4567
+    },
+    {
+      "customer_pct": 0.2043,
+      "revenue_pct": 0.487
+    },
+    {
+      "customer_pct": 0.2245,
+      "revenue_pct": 0.5158
+    },
+    {
+      "customer_pct": 0.2446,
+      "revenue_pct": 0.543
+    },
+    {
+      "customer_pct": 0.2661,
+      "revenue_pct": 0.5705
+    },
+    {
+      "customer_pct": 0.2863,
+      "revenue_pct": 0.5947
+    },
+    {
+      "customer_pct": 0.3064,
+      "revenue_pct": 0.6177
+    },
+    {
+      "customer_pct": 0.3266,
+      "revenue_pct": 0.6401
+    },
+    {
+      "customer_pct": 0.3468,
+      "revenue_pct": 0.6617
+    },
+    {
+      "customer_pct": 0.367,
+      "revenue_pct": 0.6824
+    },
+    {
+      "customer_pct": 0.3884,
+      "revenue_pct": 0.7037
+    },
+    {
+      "customer_pct": 0.4086,
+      "revenue_pct": 0.7229
+    },
+    {
+      "customer_pct": 0.4288,
+      "revenue_pct": 0.7413
+    },
+    {
+      "customer_pct": 0.4489,
+      "revenue_pct": 0.7591
+    },
+    {
+      "customer_pct": 0.4691,
+      "revenue_pct": 0.7762
+    },
+    {
+      "customer_pct": 0.4893,
+      "revenue_pct": 0.7926
+    },
+    {
+      "customer_pct": 0.5107,
+      "revenue_pct": 0.8093
+    },
+    {
+      "customer_pct": 0.5309,
+      "revenue_pct": 0.8246
+    },
+    {
+      "customer_pct": 0.5511,
+      "revenue_pct": 0.8393
+    },
+    {
+      "customer_pct": 0.5712,
+      "revenue_pct": 0.8529
+    },
+    {
+      "customer_pct": 0.5914,
+      "revenue_pct": 0.8658
+    },
+    {
+      "customer_pct": 0.6116,
+      "revenue_pct": 0.878
+    },
+    {
+      "customer_pct": 0.633,
+      "revenue_pct": 0.8902
+    },
+    {
+      "customer_pct": 0.6532,
+      "revenue_pct": 0.901
+    },
+    {
+      "customer_pct": 0.6734,
+      "revenue_pct": 0.9112
+    },
+    {
+      "customer_pct": 0.6936,
+      "revenue_pct": 0.9209
+    },
+    {
+      "customer_pct": 0.7137,
+      "revenue_pct": 0.93
+    },
+    {
+      "customer_pct": 0.7339,
+      "revenue_pct": 0.9388
+    },
+    {
+      "customer_pct": 0.7554,
+      "revenue_pct": 0.9474
+    },
+    {
+      "customer_pct": 0.7755,
+      "revenue_pct": 0.9549
+    },
+    {
+      "customer_pct": 0.7957,
+      "revenue_pct": 0.9619
+    },
+    {
+      "customer_pct": 0.8159,
+      "revenue_pct": 0.9685
+    },
+    {
+      "customer_pct": 0.8361,
+      "revenue_pct": 0.9746
+    },
+    {
+      "customer_pct": 0.8562,
+      "revenue_pct": 0.9802
+    },
+    {
+      "customer_pct": 0.8777,
+      "revenue_pct": 0.9856
+    },
+    {
+      "customer_pct": 0.8979,
+      "revenue_pct": 0.99
+    },
+    {
+      "customer_pct": 0.918,
+      "revenue_pct": 0.9935
+    },
+    {
+      "customer_pct": 0.9382,
+      "revenue_pct": 0.9962
+    },
+    {
+      "customer_pct": 0.9584,
+      "revenue_pct": 0.9982
+    },
+    {
+      "customer_pct": 0.9786,
+      "revenue_pct": 0.9995
+    },
+    {
+      "customer_pct": 1.0,
+      "revenue_pct": 1.0
+    }
+  ],
+  "churn": [
+    {
+      "customer_id": "TC-20980",
+      "customer_name": "Tamara Chand",
+      "segment": "Corporate",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 400,
+      "frequency": 5,
+      "monetary": 19052.22,
+      "profit": 8981.32,
+      "last_order": "2017-11-26"
+    },
+    {
+      "customer_id": "SC-20095",
+      "customer_name": "Sanjit Chand",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 350,
+      "frequency": 9,
+      "monetary": 14142.33,
+      "profit": 5757.41,
+      "last_order": "2018-01-15"
+    },
+    {
+      "customer_id": "BM-11140",
+      "customer_name": "Becky Martin",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 308,
+      "frequency": 4,
+      "monetary": 11789.63,
+      "profit": -1659.96,
+      "last_order": "2018-02-26"
+    },
+    {
+      "customer_id": "CJ-12010",
+      "customer_name": "Caroline Jumper",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 190,
+      "frequency": 8,
+      "monetary": 11164.97,
+      "profit": 858.74,
+      "last_order": "2018-06-24"
+    },
+    {
+      "customer_id": "CL-12565",
+      "customer_name": "Clay Ludtke",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "Champions",
+      "recency": 285,
+      "frequency": 12,
+      "monetary": 10880.55,
+      "profit": 1933.78,
+      "last_order": "2018-03-21"
+    },
+    {
+      "customer_id": "BS-11365",
+      "customer_name": "Bill Shonely",
+      "segment": "Corporate",
+      "region": "East",
+      "kmeans_segment": "At Risk",
+      "recency": 559,
+      "frequency": 5,
+      "monetary": 10501.65,
+      "profit": 2616.06,
+      "last_order": "2017-06-20"
+    },
+    {
+      "customer_id": "TB-21400",
+      "customer_name": "Tom Boeckenhauer",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 203,
+      "frequency": 7,
+      "monetary": 9133.99,
+      "profit": 2798.37,
+      "last_order": "2018-06-11"
+    },
+    {
+      "customer_id": "PF-19120",
+      "customer_name": "Peter Fuller",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "At Risk",
+      "recency": 835,
+      "frequency": 4,
+      "monetary": 9062.86,
+      "profit": -614.29,
+      "last_order": "2016-09-17"
+    },
+    {
+      "customer_id": "KD-16270",
+      "customer_name": "Karen Daniels",
+      "segment": "Consumer",
+      "region": "South",
+      "kmeans_segment": "At Risk",
+      "recency": 485,
+      "frequency": 5,
+      "monetary": 8282.36,
+      "profit": 1107.7,
+      "last_order": "2017-09-02"
+    },
+    {
+      "customer_id": "AH-10690",
+      "customer_name": "Anna H\u00c3\u00a4berlin",
+      "segment": "Corporate",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 411,
+      "frequency": 12,
+      "monetary": 7888.29,
+      "profit": 1298.02,
+      "last_order": "2017-11-15"
+    },
+    {
+      "customer_id": "JD-15895",
+      "customer_name": "Jonathan Doherty",
+      "segment": "Corporate",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 395,
+      "frequency": 11,
+      "monetary": 7610.86,
+      "profit": 1050.27,
+      "last_order": "2017-12-01"
+    },
+    {
+      "customer_id": "MS-17365",
+      "customer_name": "Maribeth Schnelling",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "Champions",
+      "recency": 274,
+      "frequency": 10,
+      "monetary": 7443.69,
+      "profit": 844.94,
+      "last_order": "2018-04-01"
+    },
+    {
+      "customer_id": "RH-19510",
+      "customer_name": "Rick Huthwaite",
+      "segment": "Home Office",
+      "region": "East",
+      "kmeans_segment": "At Risk",
+      "recency": 468,
+      "frequency": 6,
+      "monetary": 6979.18,
+      "profit": 1289.45,
+      "last_order": "2017-09-19"
+    },
+    {
+      "customer_id": "PS-19045",
+      "customer_name": "Penelope Sewall",
+      "segment": "Home Office",
+      "region": "South",
+      "kmeans_segment": "Champions",
+      "recency": 237,
+      "frequency": 7,
+      "monetary": 6843.63,
+      "profit": 1742.73,
+      "last_order": "2018-05-08"
+    },
+    {
+      "customer_id": "VD-21670",
+      "customer_name": "Valerie Dominguez",
+      "segment": "Consumer",
+      "region": "South",
+      "kmeans_segment": "At Risk",
+      "recency": 582,
+      "frequency": 6,
+      "monetary": 6442.25,
+      "profit": 1617.79,
+      "last_order": "2017-05-28"
+    },
+    {
+      "customer_id": "SB-20185",
+      "customer_name": "Sarah Brown",
+      "segment": "Consumer",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 189,
+      "frequency": 6,
+      "monetary": 6411.0,
+      "profit": 885.46,
+      "last_order": "2018-06-25"
+    },
+    {
+      "customer_id": "SD-20485",
+      "customer_name": "Shirley Daniels",
+      "segment": "Home Office",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 201,
+      "frequency": 9,
+      "monetary": 6121.11,
+      "profit": 1985.17,
+      "last_order": "2018-06-13"
+    },
+    {
+      "customer_id": "AA-10315",
+      "customer_name": "Alex Avila",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 185,
+      "frequency": 5,
+      "monetary": 5563.56,
+      "profit": -362.88,
+      "last_order": "2018-06-29"
+    },
+    {
+      "customer_id": "DP-13390",
+      "customer_name": "Dennis Pardue",
+      "segment": "Home Office",
+      "region": "Central",
+      "kmeans_segment": "Champions",
+      "recency": 359,
+      "frequency": 9,
+      "monetary": 5480.72,
+      "profit": 1571.83,
+      "last_order": "2018-01-06"
+    },
+    {
+      "customer_id": "TS-21205",
+      "customer_name": "Thomas Seio",
+      "segment": "Corporate",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 199,
+      "frequency": 7,
+      "monetary": 5371.09,
+      "profit": 862.89,
+      "last_order": "2018-06-15"
+    },
+    {
+      "customer_id": "DW-13480",
+      "customer_name": "Dianna Wilson",
+      "segment": "Home Office",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 218,
+      "frequency": 5,
+      "monetary": 5271.63,
+      "profit": 1348.76,
+      "last_order": "2018-05-27"
+    },
+    {
+      "customer_id": "SC-20725",
+      "customer_name": "Steven Cartwright",
+      "segment": "Consumer",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 188,
+      "frequency": 11,
+      "monetary": 5226.21,
+      "profit": 1276.65,
+      "last_order": "2018-06-26"
+    },
+    {
+      "customer_id": "DH-13075",
+      "customer_name": "Dave Hallsten",
+      "segment": "Corporate",
+      "region": "South",
+      "kmeans_segment": "At Risk",
+      "recency": 278,
+      "frequency": 6,
+      "monetary": 4932.87,
+      "profit": 1193.74,
+      "last_order": "2018-03-28"
+    },
+    {
+      "customer_id": "IM-15070",
+      "customer_name": "Irene Maddox",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 391,
+      "frequency": 7,
+      "monetary": 4930.47,
+      "profit": 514.65,
+      "last_order": "2017-12-05"
+    },
+    {
+      "customer_id": "JK-15640",
+      "customer_name": "Jim Kriz",
+      "segment": "Home Office",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 181,
+      "frequency": 9,
+      "monetary": 4760.43,
+      "profit": 1172.53,
+      "last_order": "2018-07-03"
+    },
+    {
+      "customer_id": "MC-17425",
+      "customer_name": "Mark Cousins",
+      "segment": "Corporate",
+      "region": "South",
+      "kmeans_segment": "At Risk",
+      "recency": 400,
+      "frequency": 5,
+      "monetary": 4432.14,
+      "profit": 1802.39,
+      "last_order": "2017-11-26"
+    },
+    {
+      "customer_id": "SR-20740",
+      "customer_name": "Steven Roelle",
+      "segment": "Home Office",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 197,
+      "frequency": 8,
+      "monetary": 4345.89,
+      "profit": 1990.42,
+      "last_order": "2018-06-17"
+    },
+    {
+      "customer_id": "CB-12535",
+      "customer_name": "Claudia Bergmann",
+      "segment": "Corporate",
+      "region": "South",
+      "kmeans_segment": "Champions",
+      "recency": 198,
+      "frequency": 8,
+      "monetary": 4246.46,
+      "profit": 1049.56,
+      "last_order": "2018-06-16"
+    },
+    {
+      "customer_id": "SV-20785",
+      "customer_name": "Stewart Visinsky",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 321,
+      "frequency": 9,
+      "monetary": 4105.3,
+      "profit": 485.03,
+      "last_order": "2018-02-13"
+    },
+    {
+      "customer_id": "CM-12715",
+      "customer_name": "Craig Molinari",
+      "segment": "Corporate",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 1035,
+      "frequency": 4,
+      "monetary": 3984.45,
+      "profit": 176.31,
+      "last_order": "2016-03-01"
+    },
+    {
+      "customer_id": "PW-19240",
+      "customer_name": "Pierre Wener",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "At Risk",
+      "recency": 465,
+      "frequency": 7,
+      "monetary": 3922.42,
+      "profit": 1290.35,
+      "last_order": "2017-09-22"
+    },
+    {
+      "customer_id": "FC-14335",
+      "customer_name": "Fred Chung",
+      "segment": "Corporate",
+      "region": "Central",
+      "kmeans_segment": "Champions",
+      "recency": 185,
+      "frequency": 7,
+      "monetary": 3889.37,
+      "profit": 714.29,
+      "last_order": "2018-06-29"
+    },
+    {
+      "customer_id": "JS-15880",
+      "customer_name": "John Stevenson",
+      "segment": "Consumer",
+      "region": "West",
+      "kmeans_segment": "At Risk",
+      "recency": 535,
+      "frequency": 5,
+      "monetary": 3868.02,
+      "profit": 564.98,
+      "last_order": "2017-07-14"
+    },
+    {
+      "customer_id": "SC-20260",
+      "customer_name": "Scott Cohen",
+      "segment": "Corporate",
+      "region": "West",
+      "kmeans_segment": "Champions",
+      "recency": 188,
+      "frequency": 8,
+      "monetary": 3729.79,
+      "profit": 671.0,
+      "last_order": "2018-06-26"
+    },
+    {
+      "customer_id": "TS-21655",
+      "customer_name": "Trudy Schmidt",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 239,
+      "frequency": 5,
+      "monetary": 3368.09,
+      "profit": 220.92,
+      "last_order": "2018-05-06"
+    },
+    {
+      "customer_id": "SC-20020",
+      "customer_name": "Sam Craven",
+      "segment": "Consumer",
+      "region": "Central",
+      "kmeans_segment": "At Risk",
+      "recency": 781,
+      "frequency": 5,
+      "monetary": 3362.96,
+      "profit": -317.05,
+      "last_order": "2016-11-10"
+    },
+    {
+      "customer_id": "RF-19345",
+      "customer_name": "Randy Ferguson",
+      "segment": "Corporate",
+      "region": "East",
+      "kmeans_segment": "Champions",
+      "recency": 391,
+      "frequency": 8,
+      "monetary": 3309.15,
+      "profit": 633.71,
+      "last_order": "2017-12-05"
+    },
+    {
+      "customer_id": "BS-11665",
+      "customer_name": "Brian Stugart",
+      "segment": "Consumer",
+      "region": "East",
+      "kmeans_segment": "At Risk",
+      "recency": 583,
+      "frequency": 3,
+      "monetary": 3288.11,
+      "profit": 238.74,
+      "last_order": "2017-05-27"
+    },
+    {
+      "customer_id": "LC-16960",
+      "customer_name": "Lindsay Castell",
+      "segment": "Home Office",
+      "region": "South",
+      "kmeans_segment": "At Risk",
+      "recency": 437,
+      "frequency": 4,
+      "monetary": 3246.63,
+      "profit": 299.48,
+      "last_order": "2017-10-20"
+    },
+    {
+      "customer_id": "MP-17470",
+      "customer_name": "Mark Packer",
+      "segment": "Home Office",
+      "region": "East",
+      "kmeans_segment": "At Risk",
+      "recency": 719,
+      "frequency": 7,
+      "monetary": 3206.13,
+      "profit": 600.29,
+      "last_order": "2017-01-11"
+    }
+  ],
+  "categories": [
+    {
+      "category": "Technology",
+      "revenue": 836154.033,
+      "profit": 145454.9481,
+      "orders": 1544,
+      "avg_discount": 0.1323,
+      "margin": 0.174,
+      "revenue_share": 0.364
+    },
+    {
+      "category": "Furniture",
+      "revenue": 741718.4233,
+      "profit": 18463.3316,
+      "orders": 1764,
+      "avg_discount": 0.1739,
+      "margin": 0.0249,
+      "revenue_share": 0.3229
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": 719047.032,
+      "profit": 122490.8008,
+      "orders": 3742,
+      "avg_discount": 0.1573,
+      "margin": 0.1704,
+      "revenue_share": 0.313
+    }
+  ],
+  "subcategories": [
+    {
+      "category": "Technology",
+      "sub_category": "Phones",
+      "revenue": 330007.054,
+      "profit": 44515.7306,
+      "orders": 814,
+      "avg_discount": 0.1546,
+      "margin": 0.1349,
+      "revenue_share": 0.1437
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "revenue": 328167.731,
+      "profit": 26602.2251,
+      "orders": 576,
+      "avg_discount": 0.17,
+      "margin": 0.0811,
+      "revenue_share": 0.1429
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Storage",
+      "revenue": 223843.608,
+      "profit": 21278.8264,
+      "orders": 777,
+      "avg_discount": 0.0747,
+      "margin": 0.0951,
+      "revenue_share": 0.0975
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "revenue": 206965.532,
+      "profit": -17725.4811,
+      "orders": 307,
+      "avg_discount": 0.2613,
+      "margin": -0.0856,
+      "revenue_share": 0.0901
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "revenue": 203412.733,
+      "profit": 30221.7633,
+      "orders": 1316,
+      "avg_discount": 0.3723,
+      "margin": 0.1486,
+      "revenue_share": 0.0886
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Machines",
+      "revenue": 189238.631,
+      "profit": 3384.7569,
+      "orders": 112,
+      "avg_discount": 0.3061,
+      "margin": 0.0179,
+      "revenue_share": 0.0824
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Accessories",
+      "revenue": 167380.318,
+      "profit": 41936.6357,
+      "orders": 718,
+      "avg_discount": 0.0785,
+      "margin": 0.2505,
+      "revenue_share": 0.0729
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "revenue": 149528.03,
+      "profit": 55617.8249,
+      "orders": 68,
+      "avg_discount": 0.1618,
+      "margin": 0.372,
+      "revenue_share": 0.0651
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Bookcases",
+      "revenue": 114879.9963,
+      "profit": -3472.556,
+      "orders": 224,
+      "avg_discount": 0.2111,
+      "margin": -0.0302,
+      "revenue_share": 0.05
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Appliances",
+      "revenue": 107532.161,
+      "profit": 18138.0054,
+      "orders": 451,
+      "avg_discount": 0.1665,
+      "margin": 0.1687,
+      "revenue_share": 0.0468
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Furnishings",
+      "revenue": 91705.164,
+      "profit": 13059.1436,
+      "orders": 877,
+      "avg_discount": 0.1383,
+      "margin": 0.1424,
+      "revenue_share": 0.0399
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Paper",
+      "revenue": 78479.206,
+      "profit": 34053.5693,
+      "orders": 1191,
+      "avg_discount": 0.0749,
+      "margin": 0.4339,
+      "revenue_share": 0.0342
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "revenue": 46673.538,
+      "profit": -1189.0995,
+      "orders": 187,
+      "avg_discount": 0.0768,
+      "margin": -0.0255,
+      "revenue_share": 0.0203
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Art",
+      "revenue": 27118.792,
+      "profit": 6527.787,
+      "orders": 731,
+      "avg_discount": 0.0749,
+      "margin": 0.2407,
+      "revenue_share": 0.0118
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Envelopes",
+      "revenue": 16476.402,
+      "profit": 6964.1767,
+      "orders": 249,
+      "avg_discount": 0.0803,
+      "margin": 0.4227,
+      "revenue_share": 0.0072
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Labels",
+      "revenue": 12486.312,
+      "profit": 5546.254,
+      "orders": 346,
+      "avg_discount": 0.0687,
+      "margin": 0.4442,
+      "revenue_share": 0.0054
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Fasteners",
+      "revenue": 3024.28,
+      "profit": 949.5182,
+      "orders": 215,
+      "avg_discount": 0.082,
+      "margin": 0.314,
+      "revenue_share": 0.0013
+    }
+  ],
+  "discount_bands": [
+    {
+      "category": "Furniture",
+      "discount_band": "0%",
+      "revenue": 256025.27,
+      "profit": 58133.0764,
+      "lines": 836,
+      "margin": 0.2271
+    },
+    {
+      "category": "Furniture",
+      "discount_band": "1-10%",
+      "revenue": 46634.247,
+      "profit": 7111.0119,
+      "lines": 76,
+      "margin": 0.1525
+    },
+    {
+      "category": "Furniture",
+      "discount_band": "11-20%",
+      "revenue": 244189.5375,
+      "profit": 7684.9406,
+      "lines": 667,
+      "margin": 0.0315
+    },
+    {
+      "category": "Furniture",
+      "discount_band": "21-30%",
+      "revenue": 99188.978,
+      "profit": -10683.2581,
+      "lines": 221,
+      "margin": -0.1077
+    },
+    {
+      "category": "Furniture",
+      "discount_band": "31-50%",
+      "revenue": 86576.3088,
+      "profit": -33942.8446,
+      "lines": 167,
+      "margin": -0.3921
+    },
+    {
+      "category": "Furniture",
+      "discount_band": ">50%",
+      "revenue": 9104.082,
+      "profit": -9839.5946,
+      "lines": 153,
+      "margin": -1.0808
+    },
+    {
+      "category": "Office Supplies",
+      "discount_band": "0%",
+      "revenue": 442150.0,
+      "profit": 130506.1064,
+      "lines": 3129,
+      "margin": 0.2952
+    },
+    {
+      "category": "Office Supplies",
+      "discount_band": "1-10%",
+      "revenue": 4324.149,
+      "profit": 1086.0808,
+      "lines": 16,
+      "margin": 0.2512
+    },
+    {
+      "category": "Office Supplies",
+      "discount_band": "11-20%",
+      "revenue": 233049.736,
+      "profit": 38038.7512,
+      "lines": 2201,
+      "margin": 0.1632
+    },
+    {
+      "category": "Office Supplies",
+      "discount_band": ">50%",
+      "revenue": 39523.147,
+      "profit": -47140.1376,
+      "lines": 680,
+      "margin": -1.1927
+    },
+    {
+      "category": "Technology",
+      "discount_band": "0%",
+      "revenue": 389733.2,
+      "profit": 132348.4204,
+      "lines": 833,
+      "margin": 0.3396
+    },
+    {
+      "category": "Technology",
+      "discount_band": "1-10%",
+      "revenue": 3410.955,
+      "profit": 832.0843,
+      "lines": 2,
+      "margin": 0.2439
+    },
+    {
+      "category": "Technology",
+      "discount_band": "11-20%",
+      "revenue": 314913.616,
+      "profit": 46032.6057,
+      "lines": 841,
+      "margin": 0.1462
+    },
+    {
+      "category": "Technology",
+      "discount_band": "21-30%",
+      "revenue": 3756.305,
+      "profit": 326.0395,
+      "lines": 5,
+      "margin": 0.0868
+    },
+    {
+      "category": "Technology",
+      "discount_band": "31-50%",
+      "revenue": 108738.448,
+      "profit": -14504.8827,
+      "lines": 143,
+      "margin": -0.1334
+    },
+    {
+      "category": "Technology",
+      "discount_band": ">50%",
+      "revenue": 15601.509,
+      "profit": -19579.3191,
+      "lines": 23,
+      "margin": -1.255
+    }
+  ],
+  "trend": [
+    {
+      "revenue": 14236.895,
+      "profit": 2450.1907,
+      "customers": 32,
+      "month": "2015-01"
+    },
+    {
+      "revenue": 4519.892,
+      "profit": 862.3084,
+      "customers": 27,
+      "month": "2015-02"
+    },
+    {
+      "revenue": 55691.009,
+      "profit": 498.7299,
+      "customers": 69,
+      "month": "2015-03"
+    },
+    {
+      "revenue": 28013.973,
+      "profit": 3500.894,
+      "customers": 64,
+      "month": "2015-04"
+    },
+    {
+      "revenue": 23648.287,
+      "profit": 2738.7096,
+      "customers": 67,
+      "month": "2015-05"
+    },
+    {
+      "revenue": 34595.1276,
+      "profit": 4976.5244,
+      "customers": 63,
+      "month": "2015-06"
+    },
+    {
+      "revenue": 33946.393,
+      "profit": -841.4826,
+      "customers": 65,
+      "month": "2015-07"
+    },
+    {
+      "revenue": 27909.4685,
+      "profit": 5318.105,
+      "customers": 70,
+      "month": "2015-08"
+    },
+    {
+      "revenue": 81777.3508,
+      "profit": 8328.0994,
+      "customers": 118,
+      "month": "2015-09"
+    },
+    {
+      "revenue": 31453.393,
+      "profit": 3448.2573,
+      "customers": 75,
+      "month": "2015-10"
+    },
+    {
+      "revenue": 78628.7167,
+      "profit": 9292.1269,
+      "customers": 139,
+      "month": "2015-11"
+    },
+    {
+      "revenue": 69545.6205,
+      "profit": 8983.5699,
+      "customers": 134,
+      "month": "2015-12"
+    },
+    {
+      "revenue": 18174.0756,
+      "profit": -3281.007,
+      "customers": 28,
+      "month": "2016-01"
+    },
+    {
+      "revenue": 11951.411,
+      "profit": 2813.8508,
+      "customers": 36,
+      "month": "2016-02"
+    },
+    {
+      "revenue": 38726.252,
+      "profit": 9732.0978,
+      "customers": 77,
+      "month": "2016-03"
+    },
+    {
+      "revenue": 34195.2085,
+      "profit": 4187.4962,
+      "customers": 69,
+      "month": "2016-04"
+    },
+    {
+      "revenue": 30131.6865,
+      "profit": 4667.869,
+      "customers": 69,
+      "month": "2016-05"
+    },
+    {
+      "revenue": 24797.292,
+      "profit": 3335.5572,
+      "customers": 68,
+      "month": "2016-06"
+    },
+    {
+      "revenue": 28765.325,
+      "profit": 3288.6483,
+      "customers": 64,
+      "month": "2016-07"
+    },
+    {
+      "revenue": 36898.3322,
+      "profit": 5355.8084,
+      "customers": 64,
+      "month": "2016-08"
+    },
+    {
+      "revenue": 64595.918,
+      "profit": 8209.1627,
+      "customers": 126,
+      "month": "2016-09"
+    },
+    {
+      "revenue": 31404.9235,
+      "profit": 2817.366,
+      "customers": 79,
+      "month": "2016-10"
+    },
+    {
+      "revenue": 75972.5635,
+      "profit": 12474.7884,
+      "customers": 146,
+      "month": "2016-11"
+    },
+    {
+      "revenue": 74919.5212,
+      "profit": 8016.9659,
+      "customers": 141,
+      "month": "2016-12"
+    },
+    {
+      "revenue": 18542.491,
+      "profit": 2824.8233,
+      "customers": 46,
+      "month": "2017-01"
+    },
+    {
+      "revenue": 22978.815,
+      "profit": 5004.5795,
+      "customers": 42,
+      "month": "2017-02"
+    },
+    {
+      "revenue": 51715.875,
+      "profit": 3611.968,
+      "customers": 80,
+      "month": "2017-03"
+    },
+    {
+      "revenue": 38750.039,
+      "profit": 2977.8149,
+      "customers": 83,
+      "month": "2017-04"
+    },
+    {
+      "revenue": 56987.728,
+      "profit": 8662.1464,
+      "customers": 96,
+      "month": "2017-05"
+    },
+    {
+      "revenue": 40344.534,
+      "profit": 4750.3781,
+      "customers": 90,
+      "month": "2017-06"
+    },
+    {
+      "revenue": 39261.963,
+      "profit": 4432.8779,
+      "customers": 89,
+      "month": "2017-07"
+    },
+    {
+      "revenue": 31115.3743,
+      "profit": 2062.0693,
+      "customers": 86,
+      "month": "2017-08"
+    },
+    {
+      "revenue": 73410.0249,
+      "profit": 9328.6576,
+      "customers": 176,
+      "month": "2017-09"
+    },
+    {
+      "revenue": 59687.745,
+      "profit": 16243.1425,
+      "customers": 95,
+      "month": "2017-10"
+    },
+    {
+      "revenue": 79411.9658,
+      "profit": 4011.4075,
+      "customers": 165,
+      "month": "2017-11"
+    },
+    {
+      "revenue": 96999.043,
+      "profit": 17885.3093,
+      "customers": 157,
+      "month": "2017-12"
+    },
+    {
+      "revenue": 43971.374,
+      "profit": 7140.4391,
+      "customers": 67,
+      "month": "2018-01"
+    },
+    {
+      "revenue": 20301.1334,
+      "profit": 1613.872,
+      "customers": 53,
+      "month": "2018-02"
+    },
+    {
+      "revenue": 58872.3528,
+      "profit": 14751.8915,
+      "customers": 115,
+      "month": "2018-03"
+    },
+    {
+      "revenue": 36521.5361,
+      "profit": 933.29,
+      "customers": 109,
+      "month": "2018-04"
+    },
+    {
+      "revenue": 44261.1102,
+      "profit": 6342.5828,
+      "customers": 113,
+      "month": "2018-05"
+    },
+    {
+      "revenue": 52981.7257,
+      "profit": 8223.3357,
+      "customers": 118,
+      "month": "2018-06"
+    },
+    {
+      "revenue": 45264.416,
+      "profit": 6952.6212,
+      "customers": 102,
+      "month": "2018-07"
+    },
+    {
+      "revenue": 63120.888,
+      "profit": 9040.9557,
+      "customers": 104,
+      "month": "2018-08"
+    },
+    {
+      "revenue": 87866.652,
+      "profit": 10991.5556,
+      "customers": 196,
+      "month": "2018-09"
+    },
+    {
+      "revenue": 77776.9232,
+      "profit": 9275.2755,
+      "customers": 136,
+      "month": "2018-10"
+    },
+    {
+      "revenue": 118447.825,
+      "profit": 9690.1037,
+      "customers": 216,
+      "month": "2018-11"
+    },
+    {
+      "revenue": 83829.3188,
+      "profit": 8483.3468,
+      "customers": 195,
+      "month": "2018-12"
+    }
+  ],
+  "recommendations": [
+    {
+      "area": "Retention",
+      "priority": "High",
+      "title": "Win back 40 high-value accounts",
+      "evidence": "40 customers in the high-value tier have not ordered in 180+ days. They account for $258K of lifetime revenue.",
+      "action": "Account-manager outreach plus a time-boxed reactivation offer, starting with the largest accounts.",
+      "metric": "Share of flagged accounts placing an order within 90 days",
+      "value_at_stake": 257592.49
+    },
+    {
+      "area": "Category margin",
+      "priority": "High",
+      "title": "Fix Furniture margin",
+      "evidence": "Furniture is 32% of revenue but earns a 2.5% margin vs. a 12.5% company average. Order lines discounted above 20% lost $54K.",
+      "action": "Cap discounts at 20% in this category and review pricing of loss-making sub-categories.",
+      "metric": "Furniture margin, tracked monthly",
+      "value_at_stake": 54465.7
+    },
+    {
+      "area": "Assortment",
+      "priority": "Medium",
+      "title": "Review 3 loss-making sub-categories",
+      "evidence": "Tables, Bookcases, Supplies lost $22K combined on $369K of revenue.",
+      "action": "Reprice, renegotiate supplier cost, or stop discounting; delist if margin stays negative.",
+      "metric": "Sub-category profit",
+      "value_at_stake": 22387.14
+    },
+    {
+      "area": "Loyalty",
+      "priority": "Medium",
+      "title": "Protect the high-value tier",
+      "evidence": "267 customers (34%) drive 65% of revenue.",
+      "action": "Loyalty tier with priority shipping and early access; monitor recency monthly so they don't slip into churn risk.",
+      "metric": "Revenue retention of the high-value tier",
+      "value_at_stake": 1495322.62
+    },
+    {
+      "area": "Growth",
+      "priority": "Low",
+      "title": "Cross-sell Technology",
+      "evidence": "Technology earns a 17.4% margin on 36% of revenue.",
+      "action": "Bundle Technology items into Champions and Recent/Promising campaigns.",
+      "metric": "Technology revenue per active customer",
+      "value_at_stake": 145454.95
+    }
+  ]
+}
